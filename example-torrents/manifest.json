@@ -1,0 +1,26 @@
+{
+  "id": "example-torrents",
+  "name": "Example Torrents",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "color": "#3F9C6D",
+  "hosts": ["torrents.example.com"],
+  "browserHosts": [],
+  "hostConcurrency": { "torrents.example.com": 5 },
+  "sources": [
+    {
+      "id": "example-torrents",
+      "name": "Example Torrents",
+      "capabilities": ["torrentSearch"]
+    }
+  ],
+  "settings": [
+    {
+      "key": "extraTerms",
+      "type": "text",
+      "label": "Extra search terms",
+      "description": "Added to every search, for example a release group you prefer.",
+      "default": ""
+    }
+  ]
+}

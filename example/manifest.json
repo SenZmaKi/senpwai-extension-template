@@ -1,0 +1,28 @@
+{
+  "id": "example",
+  "name": "Example",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "color": "#4F7CAC",
+  "hosts": ["example.com", "example.org"],
+  "browserHosts": [],
+  "hostConcurrency": { "example.com": 5, "example.org": 5 },
+  "sources": [
+    {
+      "id": "example",
+      "name": "Example",
+      "capabilities": [],
+      "maxConcurrentEpisodes": 5
+    }
+  ],
+  "settings": [
+    {
+      "key": "mirror",
+      "type": "select",
+      "label": "Mirror",
+      "description": "Which domain to use when the main one is down.",
+      "default": "main",
+      "options": { "main": "example.com", "backup": "example.org" }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "formatVersion": 1,
+  "name": "My Extensions",
+  "extensions": [
+    {
+      "id": "example",
+      "name": "Example",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "path": "example",
+      "files": {
+        "manifest.json": "267205b627b5eb4e442975cd042a7ae5d2ddf3d68791349bd3d46d9ec79f9580",
+        "index.js": "9d1184d80fd0cee3c90966b866aa38fb76cdad9df412a489020edaa65d78a229"
+      }
+    },
+    {
+      "id": "example-torrents",
+      "name": "Example Torrents",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "path": "example-torrents",
+      "files": {
+        "manifest.json": "367c15961c2b5b148f088949713589adf98581b5f525a3976781794ba1b1d6cc",
+        "index.js": "acf67351b1ab78668565394695edf45d555e391ce001326b1e96bd9d2db6eba9"
+      }
+    }
+  ]
+}
