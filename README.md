@@ -44,7 +44,7 @@ install.sh              copies extensions into a local Senpwai, for development
 
 The repository protocol (index format, what Senpwai checks on install) is
 documented in Senpwai's
-[docs/extension-repositories.md](https://github.com/SenZmaKi/Senpwai/blob/master/docs/extension-repositories.md).
+[docs/extensions/repositories.md](https://github.com/SenZmaKi/Senpwai/blob/master/docs/extensions/repositories.md).
 
 ## Writing an extension
 
@@ -55,9 +55,9 @@ DOM, `fetch` or Node APIs; HTTP, HTML parsing, crypto and file-name parsing
 go through `ctx`.
 
 The full reference is Senpwai's
-[docs/extension-api.md](https://github.com/SenZmaKi/Senpwai/blob/master/docs/extension-api.md).
-`extension-api.d.ts` here is a copy of `docs/extension-api.d.ts` from that
-repo; copy it again when the API changes. Start each `index.js` with:
+[docs/extensions/api.md](https://github.com/SenZmaKi/Senpwai/blob/master/docs/extensions/api.md).
+`extension-api.d.ts` here is a copy of `docs/extensions/extension-api.d.ts`
+from that repo; copy it again when the API changes. Start each `index.js` with:
 
 ```js
 // @ts-check
